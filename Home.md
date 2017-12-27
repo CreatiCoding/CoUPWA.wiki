@@ -10,5 +10,5 @@
 
 1. 프로젝트 소개
 2. 관련 기술
-3. 회의록
+3. [회의록](https://github.com/CreatiCoding/CoUPWA/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
