@@ -11,6 +11,12 @@
 2. 함수 작성 : Firebase 서비스, Google Cloud 서비스 또는 기타 이벤트 공급자의 이벤트를 처리하기 위해 자바스크립트 코드를 작성합니다.
 3. 배포 및 모니터링 : Firebase CLI를 사용하여 함수를 배포합니다. Firebase 콘솔을 사용하면 로그를 확인하고 검색할 수 있습니다.
 
+### firebase cloud function 개발 환경 구축
+
+firebase init function 수행
+다음과 같이 수행
+
+
 [firebase cloud function](https://firebase.google.com/docs/functions/?hl=ko)
 
 [firebase cloud function 구현](https://firebase.google.com/docs/functions/get-started?hl=ko)
