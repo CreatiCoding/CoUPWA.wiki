@@ -20,3 +20,5 @@ firebase init function 수행
 [firebase cloud function](https://firebase.google.com/docs/functions/?hl=ko)
 
 [firebase cloud function 구현](https://firebase.google.com/docs/functions/get-started?hl=ko)
+
+[cloud function reference](https://firebase.google.com/docs/reference/functions/?hl=ko)
