@@ -20,7 +20,7 @@ new Promise((resolve, reject)=>{
 3
 ```
 ***
-## 1. promise all과 for 문 사용
+## 2. promise all과 for 문 사용
 ```js
 let value = [1,2,3,4,5];
 var promises = [];
@@ -30,8 +30,8 @@ for(let i=0;i<5;i++){
 		((data)=>{
 			return new Promise((resolve, reject)=>{
 				setTimeout(() => {
-			resolve(data*10);
-			}, 3000);
+					resolve(data*10);
+				}, 3000);
 			});
 		})(value[i])
 	);
