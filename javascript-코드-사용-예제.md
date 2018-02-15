@@ -1,3 +1,6 @@
+## 개요
+ 반복적인 js 코드 사용 패턴에 대하여 잊지 않고 숙련하기 위하여 대표적인 사례 코드를 작성 후 비슷한 패턴의 코드를 작성시 매번 참고하기 위해 작성하였습니다.
+
 ## 1. promise 와 request의 사용
 ```js
 const request = require('request');
