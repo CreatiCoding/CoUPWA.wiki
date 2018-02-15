@@ -1,5 +1,6 @@
 ## promise 와 request의 사용
 ```js
+const request = require('request');
 new Promise((resolve, reject)=>{
 	console.log(1);
 	resolve(new Promise((resolve, reject)=>{
