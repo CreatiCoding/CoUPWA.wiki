@@ -12,3 +12,9 @@ new Promise((resolve, reject)=>{
 	console.log(data);
 });
 ```
+# 결과
+```
+1
+2
+3
+```
