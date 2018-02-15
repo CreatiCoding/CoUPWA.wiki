@@ -1,4 +1,4 @@
-## promise 와 request의 사용
+## 1. promise 와 request의 사용
 ```js
 const request = require('request');
 new Promise((resolve, reject)=>{
@@ -19,3 +19,4 @@ new Promise((resolve, reject)=>{
 2
 3
 ```
+***
