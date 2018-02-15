@@ -1,5 +1,5 @@
 ## promise 와 request의 사용
-```
+```js
 new Promise((resolve, reject)=>{
 	console.log(1);
 	resolve(new Promise((resolve, reject)=>{
