@@ -1,10 +1,11 @@
 # Progressive Web App
 
-광운대학교 컴퓨터공학과 with Naver
+광운대학교 컴퓨터공학과 with NAVER
 
 정석호, 강희정, 이경진, 노희정
 
-
+### Document
+1. [Github Flow 작업](CoUPWA/document/0_HowToDoWithGithubFlow.md)
 
 ### 하위 페이지
 
