@@ -5,7 +5,7 @@
 정석호, 강희정, 이경진, 노희정
 
 ### Document
-1. [Github Flow 작업](:CreatiCoding;CoUPWA;wiki;/document/0_HowToDoWithGithubFlow.md)
+1. [Github Flow 작업](/document/0_HowToDoWithGithubFlow.md)
 
 ### 하위 페이지
 
